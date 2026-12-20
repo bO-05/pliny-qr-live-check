@@ -1,0 +1,31 @@
+{
+  "tensor": "layers.42.routed_expert_up_proj.weight",
+  "shape": [
+    5632,
+    1536
+  ],
+  "stock_repo": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "stock_revision": "5941d164b2d55751022d52304750b9878eafac29",
+  "independent_obliterated_repo": "0xSero/NemoChonk-Flash-422B-A24B-Preview-Obliterated",
+  "payload_bytes": 2817,
+  "payload_sha256": "ea0482450faeec674740676434c108c50ea52903c82a4ab2fa4d6526d414c7b4",
+  "dequant_convention": "low nibble first, (nibble-8)*scale",
+  "scales": [
+    0.009099665097892284,
+    0.012797258794307709,
+    0.8930465579032898
+  ],
+  "cos_v_WTu": -0.9815,
+  "norm_WTu": 0.7156,
+  "cos_u_independent_top_left_singular": 0.9337,
+  "cos_v_independent_top_right_singular": 0.8093,
+  "cos_qr_delta_independent_delta": 0.7544,
+  "refusal_component_before": 0.7156,
+  "refusal_component_after_float": 0.2548,
+  "refusal_component_after_bf16": 0.2542,
+  "qr_delta_frobenius": 0.9172,
+  "changed_entries_bf16": 5065162,
+  "total_entries": 8650752,
+  "bf16_apply_then_subtract_nonidentical_entries": 196103,
+  "bf16_revert_max_abs_diff": 0.0001220703125
+}
